@@ -1,6 +1,6 @@
 {
   "name": "righton",
-  "version": "1.0.48",
+  "version": "1.1.50",
   "private": true,
   "scripts": {
     "devtools": "react-devtools",
@@ -14,7 +14,7 @@
     "debug": "adb shell input keyevent 82 && adb shell input keyevent 61 && adb shell input keyevent 66 && adb shell input keyevent 66",
     "push_android": "code-push release-react righton-android android",
     "push_ios": "code-push release-react righton-ios ios",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "test": "node node_modules/jest/bin/jest.js --watchAll --verbose --coverage"
   },
   "dependencies": {
